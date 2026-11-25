@@ -16,7 +16,7 @@
 
         <option value="{{ zanr }}">{{ SASAS }}</option>
         {% endfor %}
-    
+    </select>
     <table>
         <thead>
             <tr>
@@ -27,7 +27,7 @@
             </tr>
         </thead>
         <tbody>
-            {% for id, film in filmy.items() %}
+            {% for film in filmy %}
             <tr>
                 <td>{{ film.nazev }}</td>
                 <td>{{ film.zanr }}</td>
